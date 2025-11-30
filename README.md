@@ -2,6 +2,8 @@
 
 本仓库为我为本次 ADCTF2025 出的题目的综合仓库
 
+如果你在寻找本次 ADCTF2025 的所有题目，请移步 https://github.com/GDUT-ADSec/ADCTF2025
+
 ## 拉取题目
 
 ```bash
